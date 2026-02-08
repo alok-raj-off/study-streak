@@ -1,0 +1,15 @@
+# Ignore all node_modules in any subfolder
+**/node_modules/
+
+# Ignore env files anywhere
+**/.env
+
+# IDE & OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Build folders
+frontend/dist/
+frontend/build/
